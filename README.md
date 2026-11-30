@@ -11,7 +11,7 @@ Zevix Cybersecurity és una empresa (simulada) d'auditories de seguretat inform�
 
 | Recurs | Enllaç |
 |---|---|
-| Landing page | https://zevixcyber.tech/contacte.html |
+| Landing page | https://zevixcyber.tech/ |
 | Documentació de la landing page | [docs/documentacio_landing_page.md](docs/documentacio_landing_page.md) |
 | Tauler Kanban | https://kanbanflow.com/board/SLcaEb2 |
 | Presentació | https://docs.google.com/presentation/d/1A1M_U8iqhbH-U2LKK0O99uoVaj2mZWzgFXnhaH6cwtU/edit?usp=sharing |
